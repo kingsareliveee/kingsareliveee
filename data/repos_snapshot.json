@@ -4,10 +4,10 @@
   "generatedDate": "2026-12-29",
   "publicReposCount": 17,
   "languagesBytes": {
-    "TypeScript": 3665717,
+    "TypeScript": 3761983,
     "Python": 650765,
-    "JavaScript": 569762,
-    "CSS": 162882,
+    "JavaScript": 579934,
+    "CSS": 178641,
     "PLpgSQL": 75634,
     "Shell": 59860,
     "Java": 37881,
@@ -18,18 +18,18 @@
   },
   "repos": [
     {
+      "name": "tricard",
+      "primary": "TypeScript",
+      "sizeKB": 501,
+      "pushed": "2026-12-29",
+      "category": "TypeScript"
+    },
+    {
       "name": "everything-ai",
       "primary": "Shell",
       "sizeKB": 1048,
       "pushed": "2026-12-29",
       "category": "Shell"
-    },
-    {
-      "name": "tricard",
-      "primary": "TypeScript",
-      "sizeKB": 455,
-      "pushed": "2026-12-28",
-      "category": "TypeScript"
     },
     {
       "name": "musicckk",
