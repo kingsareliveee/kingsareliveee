@@ -3,7 +3,6 @@
   "displayName": "Skyhide",
   "generatedDate": "2026-12-29",
   "publicReposCount": 17,
-  "contributionsLastYear": 81,
   "languagesBytes": {
     "TypeScript": 3665717,
     "Python": 650765,
@@ -18,19 +17,103 @@
     "Batchfile": 1012
   },
   "repos": [
-    {"name": "Echo", "primary": "Python", "sizeKB": 25214, "pushed": "2026-09-30", "category": "Defence AI / ANC"},
-    {"name": "waveflow", "primary": "TypeScript", "sizeKB": 12358, "pushed": "2026-06-21", "category": "Music v1"},
-    {"name": "meetwithtripathi-clean", "primary": "TypeScript", "sizeKB": 2388, "pushed": "2026-05-18", "category": "WebRTC Video"},
-    {"name": "kuber-vault", "primary": "TypeScript", "sizeKB": 2290, "pushed": "2026-07-13", "category": "Offline Finance"},
-    {"name": "kuber-vault-main", "primary": "TypeScript", "sizeKB": 2222, "pushed": "2026-07-16", "category": "Finance Variant"},
-    {"name": "elex-vault", "primary": "TypeScript", "sizeKB": 1590, "pushed": "2026-05-28", "category": "Academic Portal"},
-    {"name": "jmvtc-bill", "primary": "TypeScript", "sizeKB": 1406, "pushed": "2026-06-24", "category": "GST Billing"},
-    {"name": "everything-ai", "primary": "Shell", "sizeKB": 1048, "pushed": "2026-12-29", "category": "AI Skills Pack"},
-    {"name": "musicckk", "primary": "TypeScript", "sizeKB": 989, "pushed": "2026-12-24", "category": "Music Streaming"},
-    {"name": "tricard", "primary": "TypeScript", "sizeKB": 455, "pushed": "2026-12-28", "category": "3D Circuit IDE"},
-    {"name": "meetwithtripathi", "primary": "TypeScript", "sizeKB": 345, "pushed": "2026-05-17", "category": "WebRTC Variant"},
-    {"name": "musicck", "primary": "TypeScript", "sizeKB": 303, "pushed": "2026-07-21", "category": "Music Variant"},
-    {"name": "elex-vault-admin", "primary": "TypeScript", "sizeKB": 287, "pushed": "2026-07-28", "category": "Portal Admin"},
-    {"name": "30-days-of-java", "primary": "Java", "sizeKB": 26, "pushed": "2026-07-04", "category": "Java Learning"}
+    {
+      "name": "everything-ai",
+      "primary": "Shell",
+      "sizeKB": 1048,
+      "pushed": "2026-12-29",
+      "category": "Shell"
+    },
+    {
+      "name": "tricard",
+      "primary": "TypeScript",
+      "sizeKB": 455,
+      "pushed": "2026-12-28",
+      "category": "TypeScript"
+    },
+    {
+      "name": "musicckk",
+      "primary": "TypeScript",
+      "sizeKB": 989,
+      "pushed": "2026-12-24",
+      "category": "TypeScript"
+    },
+    {
+      "name": "Echo",
+      "primary": "Python",
+      "sizeKB": 25214,
+      "pushed": "2026-09-30",
+      "category": "Python"
+    },
+    {
+      "name": "elex-vault-admin",
+      "primary": "TypeScript",
+      "sizeKB": 287,
+      "pushed": "2026-07-28",
+      "category": "TypeScript"
+    },
+    {
+      "name": "musicck",
+      "primary": "TypeScript",
+      "sizeKB": 303,
+      "pushed": "2026-07-21",
+      "category": "TypeScript"
+    },
+    {
+      "name": "kuber-vault-main",
+      "primary": "TypeScript",
+      "sizeKB": 2222,
+      "pushed": "2026-07-16",
+      "category": "TypeScript"
+    },
+    {
+      "name": "kuber-vault",
+      "primary": "TypeScript",
+      "sizeKB": 2290,
+      "pushed": "2026-07-13",
+      "category": "TypeScript"
+    },
+    {
+      "name": "30-days-of-java",
+      "primary": "Java",
+      "sizeKB": 26,
+      "pushed": "2026-07-04",
+      "category": "Java"
+    },
+    {
+      "name": "jmvtc-bill",
+      "primary": "TypeScript",
+      "sizeKB": 1406,
+      "pushed": "2026-06-24",
+      "category": "TypeScript"
+    },
+    {
+      "name": "waveflow",
+      "primary": "TypeScript",
+      "sizeKB": 12358,
+      "pushed": "2026-06-21",
+      "category": "TypeScript"
+    },
+    {
+      "name": "elex-vault",
+      "primary": "TypeScript",
+      "sizeKB": 1590,
+      "pushed": "2026-05-28",
+      "category": "TypeScript"
+    },
+    {
+      "name": "meetwithtripathi-clean",
+      "primary": "TypeScript",
+      "sizeKB": 2388,
+      "pushed": "2026-05-18",
+      "category": "TypeScript"
+    },
+    {
+      "name": "meetwithtripathi",
+      "primary": "TypeScript",
+      "sizeKB": 345,
+      "pushed": "2026-05-17",
+      "category": "TypeScript"
+    }
   ]
 }
