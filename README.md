@@ -184,11 +184,13 @@ rule: "Design in 3D. Wire the real backend. Ship it clean."
 
 <img width="98%" src="./profile-3d-contrib/skyhide-repo-skyline.svg" alt="Isometric 3D repository skyline (log-scaled by repo size)" />
 
-<!--
-After pushing and running the GitHub Actions once (see SETUP_GUIDE.md), uncomment either or both lines below:
+<br/><br/>
+
 <img width="95%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Live 3D contribution graph" />
+
+<br/><br/>
+
 <img width="95%" src="https://raw.githubusercontent.com/kingsareliveee/kingsareliveee/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
--->
 
 </div>
 
