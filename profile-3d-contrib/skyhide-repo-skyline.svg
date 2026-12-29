@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="492" viewBox="0 0 1040 492" role="img" aria-label="Isometric 3D repository architecture skyline">
+  <style>
+    .tower {
+      animation: breathe 5.2s ease-in-out infinite;
+    }
+    @keyframes breathe {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+  </style>
+  <defs>
+    <radialGradient id="floorGlow" cx="50%" cy="62%" r="52%">
+      <stop offset="0%" stop-color="#312E81" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1040" height="492" rx="20" fill="#0d1117" stroke="#1E293B" stroke-width="1.5"/>
+  <ellipse cx="520" cy="316" rx="460" ry="132" fill="url(#floorGlow)"/>
+
+  <!-- Header -->
+  <text x="36" y="42" font-family="Cascadia Mono, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#22D3EE">3D REPOSITORY SKYLINE</text>
+  <text x="36" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#94A3B8">All 14 non-empty public repositories · Height = log₁₀(repo size KB) · Back row = older, Front row = latest</text>
+  <text x="1004" y="44" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="12" fill="#B78AFF">MAY 2026 &#8594; DEC 2026</text>
+
+  <!-- Subtle isometric horizon stripes -->
+  <line x1="88" y1="282" x2="952" y2="282" stroke="#1E293B" stroke-dasharray="4 6" stroke-width="1"/>
+  <line x1="112" y1="416" x2="928" y2="416" stroke="#1E293B" stroke-dasharray="4 6" stroke-width="1"/>
+
+  
+  <g class="tower" style="animation-delay: -0.0s;">
+    <polygon points="118,204.90092971886264 144,217.90092971886264 144,281 118,268" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="144,217.90092971886264 170,204.90092971886264 170,268 144,281" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="144,191.90092971886264 170,204.90092971886264 144,217.90092971886264 118,204.90092971886264" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="144" y="173.90092971886264" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">meet-v1</text>
+    <text x="144" y="185.90092971886264" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">345K</text>
+  </g>
+  <g class="tower" style="animation-delay: -0.35s;">
+    <polygon points="226,183.6434521788302 252,196.6434521788302 252,289 226,276" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="252,196.6434521788302 278,183.6434521788302 278,276 252,289" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="252,170.6434521788302 278,183.6434521788302 252,196.6434521788302 226,183.6434521788302" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="252" y="152.6434521788302" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">meet-clean</text>
+    <text x="252" y="164.6434521788302" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">2.4M</text>
+  </g>
+  <g class="tower" style="animation-delay: -0.7s;">
+    <polygon points="334,181.79420818609046 360,194.79420818609046 360,281 334,268" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="360,194.79420818609046 386,181.79420818609046 386,268 360,281" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="360,168.79420818609046 386,181.79420818609046 360,194.79420818609046 334,181.79420818609046" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="360" y="150.79420818609046" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">elex-vault</text>
+    <text x="360" y="162.79420818609046" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">1.6M</text>
+  </g>
+  <g class="tower" style="animation-delay: -1.05s;">
+    <polygon points="442,158.7839658352147 468,171.7839658352147 468,289 442,276" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="468,171.7839658352147 494,158.7839658352147 494,276 468,289" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="468,145.7839658352147 494,158.7839658352147 468,171.7839658352147 442,158.7839658352147" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="468" y="127.7839658352147" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">waveflow</text>
+    <text x="468" y="139.7839658352147" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">12.4M</text>
+  </g>
+  <g class="tower" style="animation-delay: -1.4s;">
+    <polygon points="550,183.65408241157564 576,196.65408241157564 576,281 550,268" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="576,196.65408241157564 602,183.65408241157564 602,268 576,281" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="576,170.65408241157564 602,183.65408241157564 576,196.65408241157564 550,183.65408241157564" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="576" y="152.65408241157564" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">jmvtc-bill</text>
+    <text x="576" y="164.65408241157564" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">1.4M</text>
+  </g>
+  <g class="tower" style="animation-delay: -1.75s;">
+    <polygon points="658,252.0 684,265.0 684,289 658,276" fill="#c88109" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="684,265.0 710,252.0 710,276 684,289" fill="#895806" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="684,239.0 710,252.0 684,265.0 658,252.0" fill="#ffba0c" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="684" y="221.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">30d-java</text>
+    <text x="684" y="233.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#ffba0c">26K</text>
+  </g>
+  <g class="tower" style="animation-delay: -2.1s;">
+    <polygon points="766,176.2771614221731 792,189.2771614221731 792,281 766,268" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="792,189.2771614221731 818,176.2771614221731 818,268 792,281" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="792,163.2771614221731 818,176.2771614221731 792,189.2771614221731 766,176.2771614221731" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="792" y="145.2771614221731" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">kuber-vault</text>
+    <text x="792" y="157.2771614221731" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">2.3M</text>
+  </g>
+  <g class="tower" style="animation-delay: -2.45s;">
+    <polygon points="154,310.7330233733036 180,323.7330233733036 180,415 154,402" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="180,323.7330233733036 206,310.7330233733036 206,402 180,415" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="180,297.7330233733036 206,310.7330233733036 180,323.7330233733036 154,310.7330233733036" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="180" y="279.7330233733036" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">kuber-main</text>
+    <text x="180" y="291.7330233733036" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">2.2M</text>
+  </g>
+  <g class="tower" style="animation-delay: -2.8s;">
+    <polygon points="262,348.86403768302307 288,361.86403768302307 288,423 262,410" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="288,361.86403768302307 314,348.86403768302307 314,410 288,423" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="288,335.86403768302307 314,348.86403768302307 288,361.86403768302307 262,348.86403768302307" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="288" y="317.86403768302307" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">musicck</text>
+    <text x="288" y="329.86403768302307" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">303K</text>
+  </g>
+  <g class="tower" style="animation-delay: -3.15s;">
+    <polygon points="370,341.68445554510384 396,354.68445554510384 396,415 370,402" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="396,354.68445554510384 422,341.68445554510384 422,402 396,415" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="396,328.68445554510384 422,341.68445554510384 396,354.68445554510384 370,341.68445554510384" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="396" y="310.68445554510384" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">elex-admin</text>
+    <text x="396" y="322.68445554510384" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">287K</text>
+  </g>
+  <g class="tower" style="animation-delay: -3.5s;">
+    <polygon points="478,282.0 504,295.0 504,423 478,410" fill="#1badc3" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="504,295.0 530,282.0 530,410 504,423" fill="#137685" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="504,269.0 530,282.0 504,295.0 478,282.0" fill="#28f8ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="504" y="251.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">Echo</text>
+    <text x="504" y="263.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#28f8ff">25.2M</text>
+  </g>
+  <g class="tower" style="animation-delay: -3.85s;">
+    <polygon points="586,322.9744115857838 612,335.9744115857838 612,415 586,402" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="612,335.9744115857838 638,322.9744115857838 638,402 612,415" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="612,309.9744115857838 638,322.9744115857838 612,335.9744115857838 586,322.9744115857838" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="612" y="291.9744115857838" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">musicckk</text>
+    <text x="612" y="303.9744115857838" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">989K</text>
+  </g>
+  <g class="tower" style="animation-delay: -4.2s;">
+    <polygon points="694,342.7156645041124 720,355.7156645041124 720,423 694,410" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="720,355.7156645041124 746,342.7156645041124 746,410 720,423" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="720,329.7156645041124 746,342.7156645041124 720,355.7156645041124 694,342.7156645041124" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="720" y="311.7156645041124" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">tricard</text>
+    <text x="720" y="323.7156645041124" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">455K</text>
+  </g>
+  <g class="tower" style="animation-delay: -4.55s;">
+    <polygon points="802,322.09813115612735 828,335.09813115612735 828,415 802,402" fill="#0d9769" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="828,335.09813115612735 854,322.09813115612735 854,402 828,415" fill="#086748" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="828,309.09813115612735 854,322.09813115612735 828,335.09813115612735 802,322.09813115612735" fill="#12da98" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="828" y="291.09813115612735" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">everything-ai</text>
+    <text x="828" y="303.09813115612735" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#12da98">1.0M</text>
+  </g>
+
+  <!-- Footer Legend -->
+  <line x1="36" y1="440" x2="1004" y2="440" stroke="#1E293B" stroke-width="1"/>
+  <rect x="36" y="454" width="10" height="10" rx="2" fill="#3B82F6"/><text x="52" y="463" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#94A3B8">TypeScript</text><rect x="152" y="454" width="10" height="10" rx="2" fill="#22D3EE"/><text x="168" y="463" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#94A3B8">Python</text><rect x="268" y="454" width="10" height="10" rx="2" fill="#10B981"/><text x="284" y="463" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#94A3B8">Shell</text><rect x="384" y="454" width="10" height="10" rx="2" fill="#F59E0B"/><text x="400" y="463" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#94A3B8">Java</text>
+  <text x="1004" y="463" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">Live 365-day contrib skyline activates via profile-3d.yml Action</text>
+</svg>

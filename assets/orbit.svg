@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="290" viewBox="0 0 920 290" role="img" aria-label="Skyhide orbiting tech stack">
+  <defs>
+    <radialGradient id="coreSphere" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#F5F3FF"/>
+      <stop offset="28%" stop-color="#C4B5FD"/>
+      <stop offset="68%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </radialGradient>
+    <linearGradient id="ringOuter" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#B78AFF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="ringInner" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B78AFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.45"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="orbitA" d="M 118,136 A 342,84 0 1,0 802,136 A 342,84 0 1,0 118,136"/>
+    <path id="orbitB" d="M 220,136 A 240,56 0 1,0 700,136 A 240,56 0 1,0 220,136"/>
+  </defs>
+
+  <rect width="920" height="290" rx="20" fill="#0d1117"/>
+
+  <!-- Background stars -->
+  <circle cx="88" cy="48" r="1.8" fill="#67E8F9"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="834" cy="54" r="2.1" fill="#C4B5FD"><animate attributeName="opacity" values="0.85;0.15;0.85" dur="3.2s" repeatCount="indefinite"/></circle>
+  <circle cx="146" cy="242" r="1.6" fill="#A78BFA"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="778" cy="236" r="1.8" fill="#22D3EE"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.6s" repeatCount="indefinite"/></circle>
+
+  <!-- Tilted dashed ellipses -->
+  <ellipse cx="460" cy="136" rx="342" ry="84" fill="none" stroke="url(#ringOuter)" stroke-width="1.8" stroke-dasharray="9 9">
+    <animate attributeName="stroke-dashoffset" from="0" to="-180" dur="12s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="460" cy="136" rx="240" ry="56" fill="none" stroke="url(#ringInner)" stroke-width="1.5" stroke-dasharray="6 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="140" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Ambient sphere aura -->
+  <circle cx="460" cy="136" r="76" fill="#7C3AED" opacity="0.22" filter="url(#softGlow)"/>
+
+  <!-- Central 3D-shaded sphere -->
+  <circle cx="460" cy="136" r="56" fill="url(#coreSphere)">
+    <animate attributeName="r" values="55;59;55" dur="4.8s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Subtle crater / surface depth arcs -->
+  <circle cx="442" cy="120" r="10" fill="#DDD6FE" opacity="0.16"/>
+  <circle cx="484" cy="148" r="13" fill="#1E1B4B" opacity="0.24"/>
+  <circle cx="472" cy="112" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <text x="460" y="149" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#0d1117" opacity="0.88">S</text>
+
+  <!-- Outer orbit pills (4) -->
+  <g>
+    <animateMotion dur="13s" repeatCount="indefinite" begin="0s"><mpath href="#orbitA"/></animateMotion>
+    <rect x="-24" y="-13" width="48" height="26" rx="13" fill="#111827" stroke="#22D3EE" stroke-width="1.8"/>
+    <text x="0" y="5" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#67E8F9">TS</text>
+  </g>
+  <g>
+    <animateMotion dur="13s" repeatCount="indefinite" begin="-3.25s"><mpath href="#orbitA"/></animateMotion>
+    <rect x="-24" y="-13" width="48" height="26" rx="13" fill="#111827" stroke="#B78AFF" stroke-width="1.8"/>
+    <text x="0" y="5" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#DDD6FE">PY</text>
+  </g>
+  <g>
+    <animateMotion dur="13s" repeatCount="indefinite" begin="-6.5s"><mpath href="#orbitA"/></animateMotion>
+    <rect x="-24" y="-13" width="48" height="26" rx="13" fill="#111827" stroke="#F472B6" stroke-width="1.8"/>
+    <text x="0" y="5" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#FBCFE8">3D</text>
+  </g>
+  <g>
+    <animateMotion dur="13s" repeatCount="indefinite" begin="-9.75s"><mpath href="#orbitA"/></animateMotion>
+    <rect x="-24" y="-13" width="48" height="26" rx="13" fill="#111827" stroke="#10B981" stroke-width="1.8"/>
+    <text x="0" y="5" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#A7F3D0">AI</text>
+  </g>
+
+  <!-- Inner orbit pills (2) -->
+  <g>
+    <animateMotion dur="8.5s" repeatCount="indefinite" begin="-1.2s"><mpath href="#orbitB"/></animateMotion>
+    <rect x="-25" y="-12" width="50" height="24" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6"/>
+    <text x="0" y="4.5" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#BAE6FD">RTC</text>
+  </g>
+  <g>
+    <animateMotion dur="8.5s" repeatCount="indefinite" begin="-5.45s"><mpath href="#orbitB"/></animateMotion>
+    <rect x="-25" y="-12" width="50" height="24" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-width="1.6"/>
+    <text x="0" y="4.5" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">SQL</text>
+  </g>
+
+  <text x="460" y="266" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="5" fill="#94A3B8">CORE SYSTEMS IN ORBIT</text>
+</svg>

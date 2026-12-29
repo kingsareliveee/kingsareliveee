@@ -1,0 +1,6 @@
+# Intermediate raw renders (assets/ contains final optimized outputs)
+build_3d/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

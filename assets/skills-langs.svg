@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="422" viewBox="0 0 990 422" role="img" aria-label="Skyhide real language breakdown and domain capabilities">
+  <defs>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#B78AFF"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+      <animate attributeName="x1" values="-0.3;0.2;-0.3" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.9;1.4;0.9" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="stackClip"><rect x="36" y="78" width="418" height="14" rx="7"/></clipPath>
+  </defs>
+
+  <rect width="990" height="422" rx="20" fill="#0d1117"/>
+
+  <!-- Left glass panel -->
+  <rect x="14" y="14" width="468" height="394" rx="16" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="48" font-family="Cascadia Mono, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#22D3EE">LANGUAGE TELEMETRY</text>
+  <text x="454" y="48" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" fill="#64748B">5.00 MB PUBLIC CODE</text>
+  <g clip-path="url(#stackClip)">
+    <rect x="36.0" y="78" width="292.0" height="14" fill="#3B82F6"/><rect x="328.0" y="78" width="51.8" height="14" fill="#22D3EE"/><rect x="379.8" y="78" width="45.4" height="14" fill="#F1E05A"/><rect x="425.2" y="78" width="13.0" height="14" fill="#A78BFA"/><rect x="438.2" y="78" width="6.0" height="14" fill="#34D399"/><rect x="444.2" y="78" width="4.8" height="14" fill="#10B981"/><rect x="449.0" y="78" width="3.0" height="14" fill="#F59E0B"/><rect x="452.0" y="78" width="3.0" height="14" fill="#64748B"/>
+  </g>
+  
+  <circle cx="42" cy="121" r="4.5" fill="#3B82F6"/>
+  <text x="56" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">TypeScript</text>
+  <rect x="166" y="115" width="204" height="12" rx="6" fill="#1E293B"/>
+  <rect x="166" y="115" width="142.5" height="12" rx="6" fill="#3B82F6">
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+  </rect>
+  <text x="454" y="125" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" fill="#94A3B8">69.9% &#183; 3.50 MB</text>
+  <circle cx="42" cy="153" r="4.5" fill="#22D3EE"/>
+  <text x="56" y="157" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Python</text>
+  <rect x="166" y="147" width="204" height="12" rx="6" fill="#1E293B"/>
+  <rect x="166" y="147" width="25.3" height="12" rx="6" fill="#22D3EE">
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="3.4s" begin="0.25s" repeatCount="indefinite"/>
+  </rect>
+  <text x="454" y="157" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" fill="#94A3B8">12.4% &#183; 636 KB</text>
+  <circle cx="42" cy="185" r="4.5" fill="#F1E05A"/>
+  <text x="56" y="189" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">JavaScript</text>
+  <rect x="166" y="179" width="204" height="12" rx="6" fill="#1E293B"/>
+  <rect x="166" y="179" width="22.1" height="12" rx="6" fill="#F1E05A">
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="3.4s" begin="0.5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="454" y="189" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" fill="#94A3B8">10.9% &#183; 556 KB</text>
+  <circle cx="42" cy="217" r="4.5" fill="#A78BFA"/>
+  <text x="56" y="221" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">CSS</text>
+  <rect x="166" y="211" width="204" height="12" rx="6" fill="#1E293B"/>
+  <rect x="166" y="211" width="6.3" height="12" rx="6" fill="#A78BFA">
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="3.4s" begin="0.75s" repeatCount="indefinite"/>
+  </rect>
+  <text x="454" y="221" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" fill="#94A3B8"> 3.1% &#183; 159 KB</text>
+  <circle cx="42" cy="249" r="4.5" fill="#34D399"/>
+  <text x="56" y="253" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">PLpgSQL</text>
+  <rect x="166" y="243" width="204" height="12" rx="6" fill="#1E293B"/>
+  <rect x="166" y="243" width="5.0" height="12" rx="6" fill="#34D399">
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="3.4s" begin="1.0s" repeatCount="indefinite"/>
+  </rect>
+  <text x="454" y="253" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" fill="#94A3B8"> 1.4% &#183; 74 KB</text>
+  <circle cx="42" cy="281" r="4.5" fill="#10B981"/>
+  <text x="56" y="285" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Shell</text>
+  <rect x="166" y="275" width="204" height="12" rx="6" fill="#1E293B"/>
+  <rect x="166" y="275" width="5.0" height="12" rx="6" fill="#10B981">
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="3.4s" begin="1.25s" repeatCount="indefinite"/>
+  </rect>
+  <text x="454" y="285" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" fill="#94A3B8"> 1.1% &#183; 58 KB</text>
+  <circle cx="42" cy="313" r="4.5" fill="#F59E0B"/>
+  <text x="56" y="317" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Java</text>
+  <rect x="166" y="307" width="204" height="12" rx="6" fill="#1E293B"/>
+  <rect x="166" y="307" width="5.0" height="12" rx="6" fill="#F59E0B">
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="3.4s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="454" y="317" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" fill="#94A3B8"> 0.7% &#183; 37 KB</text>
+  <circle cx="42" cy="345" r="4.5" fill="#94A3B8"/>
+  <text x="56" y="349" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">HTML &amp; Infra</text>
+  <rect x="166" y="339" width="204" height="12" rx="6" fill="#1E293B"/>
+  <rect x="166" y="339" width="5.0" height="12" rx="6" fill="#94A3B8">
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="3.4s" begin="1.75s" repeatCount="indefinite"/>
+  </rect>
+  <text x="454" y="349" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" fill="#94A3B8"> 0.5% &#183; 24 KB</text>
+  <text x="36" y="392" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" fill="#475569">Computed from GitHub API bytes across 17 public repos (2026-12-29)</text>
+
+  <!-- Right glass panel -->
+  <rect x="504" y="14" width="472" height="394" rx="16" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="530" y="48" font-family="Cascadia Mono, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#B78AFF">ENGINEERING DOMAINS</text>
+  <text x="954" y="48" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" fill="#64748B">EVIDENCE-MAPPED</text>
+  <line x1="530" y1="62" x2="954" y2="62" stroke="#1E293B" stroke-width="1"/>
+  
+  <text x="530" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E9D5FF">Full-Stack TS &amp; React</text>
+  <text x="954" y="92" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">tricard · musicckk · elex-vault</text>
+  <rect x="530" y="101" width="424" height="12" rx="6" fill="#1E293B"/>
+  <rect x="530" y="101" width="398.6" height="12" rx="6" fill="url(#shimmer)">
+    <animate attributeName="opacity" values="0.88;1;0.88" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
+  </rect>
+  <text x="530" y="139" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E9D5FF">AI / ML &amp; Audio DSP</text>
+  <text x="954" y="139" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">Echo Shield · everything-ai</text>
+  <rect x="530" y="148" width="424" height="12" rx="6" fill="#1E293B"/>
+  <rect x="530" y="148" width="364.6" height="12" rx="6" fill="url(#shimmer)">
+    <animate attributeName="opacity" values="0.88;1;0.88" dur="3.6s" begin="0.28s" repeatCount="indefinite"/>
+  </rect>
+  <text x="530" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E9D5FF">3D / WebGL / Three.js</text>
+  <text x="954" y="186" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">tricard Viewport3D · Blender</text>
+  <rect x="530" y="195" width="424" height="12" rx="6" fill="#1E293B"/>
+  <rect x="530" y="195" width="339.2" height="12" rx="6" fill="url(#shimmer)">
+    <animate attributeName="opacity" values="0.88;1;0.88" dur="3.6s" begin="0.56s" repeatCount="indefinite"/>
+  </rect>
+  <text x="530" y="233" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E9D5FF">Realtime WebRTC &amp; Edge</text>
+  <text x="954" y="233" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">meetwithtripathi · CF Worker</text>
+  <rect x="530" y="242" width="424" height="12" rx="6" fill="#1E293B"/>
+  <rect x="530" y="242" width="347.7" height="12" rx="6" fill="url(#shimmer)">
+    <animate attributeName="opacity" values="0.88;1;0.88" dur="3.6s" begin="0.84s" repeatCount="indefinite"/>
+  </rect>
+  <text x="530" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E9D5FF">Offline-First &amp; Android</text>
+  <text x="954" y="280" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">kuber-vault · Dexie · Capacitor</text>
+  <rect x="530" y="289" width="424" height="12" rx="6" fill="#1E293B"/>
+  <rect x="530" y="289" width="330.7" height="12" rx="6" fill="url(#shimmer)">
+    <animate attributeName="opacity" values="0.88;1;0.88" dur="3.6s" begin="1.12s" repeatCount="indefinite"/>
+  </rect>
+  <text x="530" y="327" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E9D5FF">SQL &amp; Schema Design</text>
+  <text x="954" y="327" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">Supabase · PLpgSQL · jmvtc-bill</text>
+  <rect x="530" y="336" width="424" height="12" rx="6" fill="#1E293B"/>
+  <rect x="530" y="336" width="322.2" height="12" rx="6" fill="url(#shimmer)">
+    <animate attributeName="opacity" values="0.88;1;0.88" dur="3.6s" begin="1.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="530" y="392" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" fill="#475569">Auto-refreshed via .github/workflows/update-stats.yml</text>
+</svg>
