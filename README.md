@@ -9,10 +9,10 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Brand-Skyhide-B78AFF?style=for-the-badge&logo=sparkles&logoColor=0d1117" alt="Skyhide brand" />
-<a href="https://github.com/kingsareliveee?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-17-22D3EE?style=for-the-badge&logo=github&logoColor=0d1117" alt="Public repos" /></a>
-<a href="https://github.com/kingsareliveee?tab=followers"><img src="https://img.shields.io/github/followers/kingsareliveee?label=Followers&style=for-the-badge&color=6366F1&logo=github" alt="Followers" /></a>
-<img src="https://img.shields.io/badge/Mode-Shipping%20in%203D-0d1117?style=for-the-badge&logo=blender&logoColor=B78AFF" alt="Mode" />
+<img src="https://img.shields.io/badge/Brand-Skyhide-6D28D9?style=for-the-badge" alt="Skyhide brand" />
+<a href="https://github.com/kingsareliveee?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-17-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="Public repos" /></a>
+<a href="https://github.com/kingsareliveee?tab=followers"><img src="https://img.shields.io/github/followers/kingsareliveee?label=Followers&style=for-the-badge&color=4F46E5&logo=github&logoColor=white" alt="Followers" /></a>
+<img src="https://img.shields.io/badge/Mode-Shipping%20in%203D-1E1B4B?style=for-the-badge&logo=blender&logoColor=B78AFF" alt="Mode" />
 
 </div>
 
@@ -54,63 +54,25 @@ rule: "Design in 3D. Wire the real backend. Ship it clean."
 
 <div align="center">
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/kingsareliveee/Echo">
-        <img src="./assets/cards/card-echo.png" width="100%" alt="Echo Shield — Defence AI Adaptive Noise Cancellation" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/kingsareliveee/tricard">
-        <img src="./assets/cards/card-tricard.png" width="100%" alt="TRICARD V4 — 2D/3D Circuit Simulator IDE" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/kingsareliveee/musicckk">
-        <img src="./assets/cards/card-musicckk.png" width="100%" alt="Musick — Full-Stack Music Streaming App" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/kingsareliveee/everything-ai">
-        <img src="./assets/cards/card-everything-ai.png" width="100%" alt="Everything AI — Agent Plugins & 11 Skills Pack" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/kingsareliveee/kuber-vault">
-        <img src="./assets/cards/card-kuber-vault.png" width="100%" alt="Kuber Vault — Offline-First Finance & Android App" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/kingsareliveee/elex-vault">
-        <img src="./assets/cards/card-elex-vault.png" width="100%" alt="ELEX Vault — DAVV Academic Portal + Admin" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/kingsareliveee/meetwithtripathi-clean">
-        <img src="./assets/cards/card-meetwithtripathi.png" width="100%" alt="MeetwithTripathi — Anonymous WebRTC Video Calling" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/kingsareliveee/jmvtc-bill">
-        <img src="./assets/cards/card-jmvtc-bill.png" width="100%" alt="JMVTC Bill — GST Transport Billing & PDF Engine" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/kingsareliveee/30-days-of-java">
-        <img src="./assets/cards/card-30-days-of-java.png" width="100%" alt="30 Days of Java — OOP Learning Journal" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/kingsareliveee/Echo"><img src="./assets/cards/card-echo.png" width="49%" alt="Echo Shield — Defence AI Adaptive Noise Cancellation" /></a>
+  <a href="https://github.com/kingsareliveee/tricard"><img src="./assets/cards/card-tricard.png" width="49%" alt="TRICARD V4 — 2D/3D Circuit Simulator IDE" /></a>
+</p>
+<p>
+  <a href="https://github.com/kingsareliveee/musicckk"><img src="./assets/cards/card-musicckk.png" width="49%" alt="Musick — Full-Stack Music Streaming App" /></a>
+  <a href="https://github.com/kingsareliveee/everything-ai"><img src="./assets/cards/card-everything-ai.png" width="49%" alt="Everything AI — Agent Plugins & 11 Skills Pack" /></a>
+</p>
+<p>
+  <a href="https://github.com/kingsareliveee/kuber-vault"><img src="./assets/cards/card-kuber-vault.png" width="49%" alt="Kuber Vault — Offline-First Finance & Android App" /></a>
+  <a href="https://github.com/kingsareliveee/elex-vault"><img src="./assets/cards/card-elex-vault.png" width="49%" alt="ELEX Vault — DAVV Academic Portal + Admin" /></a>
+</p>
+<p>
+  <a href="https://github.com/kingsareliveee/meetwithtripathi-clean"><img src="./assets/cards/card-meetwithtripathi.png" width="49%" alt="MeetwithTripathi — Anonymous WebRTC Video Calling" /></a>
+  <a href="https://github.com/kingsareliveee/jmvtc-bill"><img src="./assets/cards/card-jmvtc-bill.png" width="49%" alt="JMVTC Bill — GST Transport Billing & PDF Engine" /></a>
+</p>
+<p>
+  <a href="https://github.com/kingsareliveee/30-days-of-java"><img src="./assets/cards/card-30-days-of-java.png" width="98.5%" alt="30 Days of Java — OOP Learning Journal" /></a>
+</p>
 
 </div>
 
@@ -154,9 +116,13 @@ rule: "Design in 3D. Wire the real backend. Ship it clean."
 
 <img src="https://skillicons.dev/icons?i=ts,py,js,java,html,css,bash,postgres&theme=dark" alt="Languages" />
 
+<br/><br/>
+
 **Frameworks, 3D & Data**
 
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,blender,supabase,androidstudio&theme=dark" alt="Frameworks, 3D and Data" />
+
+<br/><br/>
 
 **Cloud & Tooling**
 
@@ -165,10 +131,10 @@ rule: "Design in 3D. Wire the real backend. Ship it clean."
 <br/><br/>
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=B78AFF" alt="Three.js" />
-<img src="https://img.shields.io/badge/Blender%204.3-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=0d1117" alt="Supabase" />
-<img src="https://img.shields.io/badge/WebRTC-22D3EE?style=for-the-badge&logo=webrtc&logoColor=0d1117" alt="WebRTC" />
+<img src="https://img.shields.io/badge/Three.js-1E1B4B?style=for-the-badge&logo=threedotjs&logoColor=B78AFF" alt="Three.js" />
+<img src="https://img.shields.io/badge/Blender%204.3.2-C2410C?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
+<img src="https://img.shields.io/badge/Supabase-047857?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+<img src="https://img.shields.io/badge/WebRTC-0E7490?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC" />
 
 </div>
 
@@ -190,7 +156,11 @@ rule: "Design in 3D. Wire the real backend. Ship it clean."
 
 <br/><br/>
 
-<img width="95%" src="https://raw.githubusercontent.com/kingsareliveee/kingsareliveee/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kingsareliveee/kingsareliveee/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kingsareliveee/kingsareliveee/output/github-contribution-grid-snake.svg" />
+  <img width="95%" alt="Contribution snake" src="https://raw.githubusercontent.com/kingsareliveee/kingsareliveee/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 </div>
 

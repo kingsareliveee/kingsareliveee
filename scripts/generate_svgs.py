@@ -308,10 +308,10 @@ def build_repo_skyline(snap):
         row = idx // 7  # 0 = older (back row), 1 = newer (front row)
         col = idx % 7
         bx = 162 + col * 108 + (18 if row == 1 else -18)
-        by = (268 if row == 0 else 402) + (col % 2) * 8
+        by = (262 if row == 0 else 408) + (col % 2) * 8
 
         norm = (math.log10(max(r["sizeKB"], 10)) - min_log) / max(max_log - min_log, 0.01)
-        bh = 24 + norm * 104  # capped at 128px so tallest label clears header cleanly
+        bh = 24 + norm * 92  # capped at 116px so back/front rows have clean vertical separation
         base_col = LANG_COLORS.get(r["primary"], "#8B5CF6")
         top_c = shade(base_col, 1.18)
         left_c = shade(base_col, 0.82)
@@ -380,7 +380,7 @@ def build_repo_skyline(snap):
   <!-- Footer Legend -->
   <line x1="36" y1="440" x2="1004" y2="440" stroke="#1E293B" stroke-width="1"/>
   {"".join(legend_items)}
-  <text x="1004" y="463" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">Live 365-day contrib skyline activates via profile-3d.yml Action</text>
+  <text x="1004" y="463" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">Live 365-day contrib skyline &amp; snake rendered below</text>
 </svg>
 """
     path = os.path.join(CONTRIB, "skyhide-repo-skyline.svg")
@@ -392,6 +392,7 @@ def build_repo_skyline(snap):
 def build_wave():
     svg = """<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-label="Skyhide wave footer">
   <defs>
+    <clipPath id="waveClip"><rect x="1" y="1" width="1198" height="174" rx="22"/></clipPath>
     <linearGradient id="wBack" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#1E1B4B"/><stop offset="50%" stop-color="#4F46E5"/><stop offset="100%" stop-color="#1E1B4B"/>
     </linearGradient>
@@ -402,33 +403,36 @@ def build_wave():
       <stop offset="0%" stop-color="#0891B2"/><stop offset="50%" stop-color="#22D3EE"/><stop offset="100%" stop-color="#0891B2"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="176" fill="#0d1117"/>
+  <g clip-path="url(#waveClip)">
+    <rect width="1200" height="176" fill="#0d1117"/>
 
-  <circle cx="140" cy="30" r="1.8" fill="#67E8F9"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
-  <circle cx="310" cy="18" r="1.5" fill="#C4B5FD"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite"/></circle>
-  <circle cx="890" cy="22" r="1.8" fill="#B78AFF"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.7s" repeatCount="indefinite"/></circle>
-  <circle cx="1065" cy="34" r="1.6" fill="#22D3EE"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="30" r="1.8" fill="#67E8F9"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="310" cy="18" r="1.5" fill="#C4B5FD"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="890" cy="22" r="1.8" fill="#B78AFF"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="1065" cy="34" r="1.6" fill="#22D3EE"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.4s" repeatCount="indefinite"/></circle>
 
-  <text x="600" y="50" text-anchor="middle" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="6" fill="#F8FAFC">BUILT IN SILENCE  &#183;  SHIPPED TO SKY</text>
+    <text x="600" y="54" text-anchor="middle" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="6" fill="#F8FAFC">BUILT IN SILENCE  &#183;  SHIPPED TO SKY</text>
 
-  <path fill="url(#wBack)" fill-opacity="0.72">
-    <animate attributeName="d" dur="7.5s" repeatCount="indefinite" values="
-      M0,96 C220,62 420,128 640,94 C860,60 1040,122 1200,88 L1200,176 L0,176 Z;
-      M0,88 C200,126 430,60 660,100 C880,136 1050,68 1200,98 L1200,176 L0,176 Z;
-      M0,96 C220,62 420,128 640,94 C860,60 1040,122 1200,88 L1200,176 L0,176 Z"/>
-  </path>
-  <path fill="url(#wMid)" fill-opacity="0.62">
-    <animate attributeName="d" dur="5.8s" repeatCount="indefinite" values="
-      M0,114 C240,144 450,82 680,116 C900,146 1060,92 1200,118 L1200,176 L0,176 Z;
-      M0,122 C230,86 460,144 690,108 C920,76 1070,138 1200,110 L1200,176 L0,176 Z;
-      M0,114 C240,144 450,82 680,116 C900,146 1060,92 1200,118 L1200,176 L0,176 Z"/>
-  </path>
-  <path fill="url(#wFront)" fill-opacity="0.54">
-    <animate attributeName="d" dur="4.6s" repeatCount="indefinite" values="
-      M0,136 C260,112 520,162 780,130 C980,108 1100,152 1200,132 L1200,176 L0,176 Z;
-      M0,142 C250,162 500,112 760,142 C960,162 1100,118 1200,140 L1200,176 L0,176 Z;
-      M0,136 C260,112 520,162 780,130 C980,108 1100,152 1200,132 L1200,176 L0,176 Z"/>
-  </path>
+    <path fill="url(#wBack)" fill-opacity="0.72">
+      <animate attributeName="d" dur="7.5s" repeatCount="indefinite" values="
+        M0,96 C220,62 420,128 640,94 C860,60 1040,122 1200,88 L1200,176 L0,176 Z;
+        M0,88 C200,126 430,60 660,100 C880,136 1050,68 1200,98 L1200,176 L0,176 Z;
+        M0,96 C220,62 420,128 640,94 C860,60 1040,122 1200,88 L1200,176 L0,176 Z"/>
+    </path>
+    <path fill="url(#wMid)" fill-opacity="0.62">
+      <animate attributeName="d" dur="5.8s" repeatCount="indefinite" values="
+        M0,114 C240,144 450,82 680,116 C900,146 1060,92 1200,118 L1200,176 L0,176 Z;
+        M0,122 C230,86 460,144 690,108 C920,76 1070,138 1200,110 L1200,176 L0,176 Z;
+        M0,114 C240,144 450,82 680,116 C900,146 1060,92 1200,118 L1200,176 L0,176 Z"/>
+    </path>
+    <path fill="url(#wFront)" fill-opacity="0.54">
+      <animate attributeName="d" dur="4.6s" repeatCount="indefinite" values="
+        M0,136 C260,112 520,162 780,130 C980,108 1100,152 1200,132 L1200,176 L0,176 Z;
+        M0,142 C250,162 500,112 760,142 C960,162 1100,118 1200,140 L1200,176 L0,176 Z;
+        M0,136 C260,112 520,162 780,130 C980,108 1100,152 1200,132 L1200,176 L0,176 Z"/>
+    </path>
+  </g>
+  <rect x="1" y="1" width="1198" height="174" rx="22" fill="none" stroke="#1E293B" stroke-width="1.5"/>
 </svg>
 """
     path = os.path.join(ASSETS, "wave.svg")

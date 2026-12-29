@@ -30,10 +30,10 @@ def load_font(candidates, size):
     return ImageFont.load_default()
 
 
-F_HERO_TITLE = load_font(["bahnschrift.ttf", "segoeuib.ttf", "arialbd.ttf"], 114)
-F_HERO_SUB = load_font(["segoeui.ttf", "calibri.ttf", "arial.ttf"], 27)
-F_HERO_EYEBROW = load_font(["CascadiaMono.ttf", "consolab.ttf", "arialbd.ttf"], 17)
-F_HERO_META = load_font(["CascadiaMono.ttf", "consola.ttf", "arial.ttf"], 17)
+F_HERO_TITLE = load_font(["bahnschrift.ttf", "segoeuib.ttf", "arialbd.ttf"], 112)
+F_HERO_SUB = load_font(["segoeui.ttf", "calibri.ttf", "arial.ttf"], 23)
+F_HERO_EYEBROW = load_font(["CascadiaMono.ttf", "consolab.ttf", "arialbd.ttf"], 16)
+F_HERO_META = load_font(["CascadiaMono.ttf", "consola.ttf", "arial.ttf"], 15)
 
 F_CARD_EYE = load_font(["CascadiaMono.ttf", "consolab.ttf"], 14)
 F_CARD_TITLE = load_font(["bahnschrift.ttf", "segoeuib.ttf"], 37)
@@ -141,33 +141,30 @@ def build_hero():
             bp[x, y] = (*gh_bg, a)
     comp = Image.alpha_composite(comp, bot)
 
-    # Typography block on left
+    # Typography block on left (kept cleanly clear of the right-side 3D portal ring)
     d = ImageDraw.Draw(comp)
-    x0 = 84
-    # Eyebrow badge
-    draw_pill(d, (x0, 96), "●  SKYHIDE  //  @kingsareliveee", F_HERO_EYEBROW,
+    x0 = 72
+    draw_pill(d, (x0, 100), "●  SKYHIDE  //  @kingsareliveee", F_HERO_EYEBROW,
               fg=hex_rgb("#67E8F9"), bg=(14, 24, 44, 220), border=(*hex_rgb("#22D3EE"), 125),
-              pad_x=16, pad_y=9, radius=14)
+              pad_x=15, pad_y=8, radius=13)
 
-    # Subtle glow behind wordmark
     glow_layer = Image.new("RGBA", (1600, 540), (0, 0, 0, 0))
     gd = ImageDraw.Draw(glow_layer)
-    gd.text((x0 - 2, 162), "SKYHIDE", font=F_HERO_TITLE, fill=(*hex_rgb("#8B5CF6"), 72))
+    gd.text((x0 - 2, 166), "SKYHIDE", font=F_HERO_TITLE, fill=(*hex_rgb("#8B5CF6"), 72))
     glow_layer = glow_layer.filter(ImageFilter.GaussianBlur(14))
     comp = Image.alpha_composite(comp, glow_layer)
-    draw_gradient_text(comp, (x0 - 2, 162), "SKYHIDE", F_HERO_TITLE, "#FFFFFF", "#C4B5FD", "#22D3EE")
+    draw_gradient_text(comp, (x0 - 2, 166), "SKYHIDE", F_HERO_TITLE, "#FFFFFF", "#C4B5FD", "#22D3EE")
 
     d = ImageDraw.Draw(comp)
-    d.text((x0 + 2, 304), "Building 3D tools, AI systems, audio engines & full-stack apps.",
+    d.text((x0 + 2, 306), "3D tools, defence AI, audio & full-stack apps.",
            font=F_HERO_SUB, fill=(214, 223, 242, 245))
-    d.text((x0 + 2, 344), "Turn circuits, sound, and ideas into software that actually ships.",
+    d.text((x0 + 2, 342), "Built from circuits, sound & code that ships.",
            font=F_HERO_SUB, fill=(148, 163, 194, 235))
 
-    # Accent hairline divider
-    d.line([(x0 + 2, 404), (x0 + 540, 404)], fill=(*hex_rgb("#6366F1"), 130), width=2)
-    d.line([(x0 + 2, 404), (x0 + 185, 404)], fill=(*hex_rgb("#22D3EE"), 235), width=2)
+    d.line([(x0 + 2, 398), (x0 + 472, 398)], fill=(*hex_rgb("#6366F1"), 130), width=2)
+    d.line([(x0 + 2, 398), (x0 + 168, 398)], fill=(*hex_rgb("#22D3EE"), 235), width=2)
 
-    d.text((x0 + 2, 424), "17 PUBLIC REPOS   ·   11 LANGUAGES   ·   SIH 2026   ·   ACTIVE 2026",
+    d.text((x0 + 2, 418), "17 PUBLIC REPOS  ·  11 LANGUAGES  ·  SIH 2026",
            font=F_HERO_META, fill=(167, 139, 250, 235))
 
     # Rounded clip + crisp outer border on #0d1117 canvas
@@ -223,7 +220,7 @@ CARD_SPECS = [
         "title": "Everything AI",
         "lines": ["Bundled agent plugins & 11 skills for", "3D, film, Claude SDK & orchestration."],
         "tags": ["Shell", "Python", "JS", "TS"],
-        "meta": "1.0 MB  ·  Latest  ·  Pushed Dec 29, 2026",
+        "meta": "1.0 MB  ·  Latest  ·  Pushed Dec 2026",
         "accent": "#A78BFA",
     },
     {
@@ -234,7 +231,7 @@ CARD_SPECS = [
         "title": "Kuber Vault",
         "lines": ["Local-first expense & analytics app", "with Dexie IndexedDB & Capacitor APK."],
         "tags": ["TypeScript", "Dexie", "Capacitor"],
-        "meta": "2.3 MB  ·  Web + Android  ·  Jul 2026",
+        "meta": "2.3 MB  ·  Web + Android  ·  Pushed Jul 2026",
         "accent": "#10B981",
     },
     {
@@ -245,7 +242,7 @@ CARD_SPECS = [
         "title": "ELEX Vault",
         "lines": ["ELEX DAVV question paper hub paired", "with dedicated elex-vault-admin panel."],
         "tags": ["TypeScript", "Supabase", "Recharts"],
-        "meta": "1.6 MB  ·  Pinned (×2)  ·  Jul 2026",
+        "meta": "1.6 MB  ·  Pinned (×2)  ·  Pushed Jul 2026",
         "accent": "#38BDF8",
     },
     {
@@ -256,7 +253,7 @@ CARD_SPECS = [
         "title": "MeetwithTripathi",
         "lines": ["Anonymous room-code video calls with", "live chat via Supabase Realtime."],
         "tags": ["TypeScript", "WebRTC", "Zustand"],
-        "meta": "2.4 MB  ·  Glass UI  ·  May 2026",
+        "meta": "2.4 MB  ·  Glass UI  ·  Pushed May 2026",
         "accent": "#22D3EE",
     },
     {
@@ -266,8 +263,8 @@ CARD_SPECS = [
         "eyebrow": "GST BILLING & PDF ENGINE",
         "title": "JMVTC Bill",
         "lines": ["Transport invoicing with party/truck", "masters, GSTIN schema & PDF export."],
-        "tags": ["TypeScript", "PLpgSQL", "html2pdf"],
-        "meta": "1.4 MB  ·  Full-Stack  ·  Jun 2026",
+        "tags": ["TypeScript", "PLpgSQL", "html2pdf.js"],
+        "meta": "1.4 MB  ·  Full-Stack  ·  Pushed Jun 2026",
         "accent": "#14B8A6",
     },
 ]
@@ -339,7 +336,7 @@ def build_java_banner():
     d.text((x0, 136), "Daily programming journal from basics to OOP — loops, arrays, strings, methods & problem solving.",
            font=F_CARD_BODY, fill=(196, 198, 212, 242))
     tx = x0
-    for tag in ["Java", "OOP", "Data Structures", "Loops & Arrays", "35.3 KB"]:
+    for tag in ["Java", "OOP", "Data Structures", "Loops & Arrays", "26 KB Repo"]:
         tx = draw_pill(d, (tx, 184), tag, F_CARD_TAG,
                        fg=(254, 243, 199), bg=(32, 24, 16, 225), border=(*acc, 105),
                        pad_x=11, pad_y=6, radius=8)

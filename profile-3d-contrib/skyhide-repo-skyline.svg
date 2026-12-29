@@ -29,106 +29,106 @@
 
   
   <g class="tower" style="animation-delay: -0.0s;">
-    <polygon points="118,204.90092971886264 144,217.90092971886264 144,281 118,268" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="144,217.90092971886264 170,204.90092971886264 170,268 144,281" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="144,191.90092971886264 170,204.90092971886264 144,217.90092971886264 118,204.90092971886264" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="144" y="173.90092971886264" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">meet-v1</text>
-    <text x="144" y="185.90092971886264" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">345K</text>
+    <polygon points="118,203.41236090514772 144,216.41236090514772 144,275 118,262" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="144,216.41236090514772 170,203.41236090514772 170,262 144,275" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="144,190.41236090514772 170,203.41236090514772 144,216.41236090514772 118,203.41236090514772" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="144" y="172.41236090514772" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">meet-v1</text>
+    <text x="144" y="184.41236090514772" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">345K</text>
   </g>
   <g class="tower" style="animation-delay: -0.35s;">
-    <polygon points="226,183.6434521788302 252,196.6434521788302 252,289 226,276" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="252,196.6434521788302 278,183.6434521788302 278,276 252,289" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="252,170.6434521788302 278,183.6434521788302 252,196.6434521788302 226,183.6434521788302" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="252" y="152.6434521788302" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">meet-clean</text>
-    <text x="252" y="164.6434521788302" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">2.4M</text>
+    <polygon points="226,185.53074615819594 252,198.53074615819594 252,283 226,270" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="252,198.53074615819594 278,185.53074615819594 278,270 252,283" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="252,172.53074615819594 278,185.53074615819594 252,198.53074615819594 226,185.53074615819594" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="252" y="154.53074615819594" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">meet-clean</text>
+    <text x="252" y="166.53074615819594" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">2.4M</text>
   </g>
   <g class="tower" style="animation-delay: -0.7s;">
-    <polygon points="334,181.79420818609046 360,194.79420818609046 360,281 334,268" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="360,194.79420818609046 386,181.79420818609046 386,268 360,281" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="360,168.79420818609046 386,181.79420818609046 360,194.79420818609046 334,181.79420818609046" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="360" y="150.79420818609046" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">elex-vault</text>
-    <text x="360" y="162.79420818609046" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">1.6M</text>
+    <polygon points="334,182.97179954923385 360,195.97179954923385 360,275 334,262" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="360,195.97179954923385 386,182.97179954923385 386,262 360,275" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="360,169.97179954923385 386,182.97179954923385 360,195.97179954923385 334,182.97179954923385" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="360" y="151.97179954923385" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">elex-vault</text>
+    <text x="360" y="163.97179954923385" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">1.6M</text>
   </g>
   <g class="tower" style="animation-delay: -1.05s;">
-    <polygon points="442,158.7839658352147 468,171.7839658352147 468,289 442,276" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="468,171.7839658352147 494,158.7839658352147 494,276 468,289" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="468,145.7839658352147 494,158.7839658352147 468,171.7839658352147 442,158.7839658352147" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="468" y="127.7839658352147" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">waveflow</text>
-    <text x="468" y="139.7839658352147" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">12.4M</text>
+    <polygon points="442,163.53966208499762 468,176.53966208499762 468,283 442,270" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="468,176.53966208499762 494,163.53966208499762 494,270 468,283" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="468,150.53966208499762 494,163.53966208499762 468,176.53966208499762 442,163.53966208499762" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="468" y="132.53966208499762" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">waveflow</text>
+    <text x="468" y="144.53966208499762" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">12.4M</text>
   </g>
   <g class="tower" style="animation-delay: -1.4s;">
-    <polygon points="550,183.65408241157564 576,196.65408241157564 576,281 550,268" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="576,196.65408241157564 602,183.65408241157564 602,268 576,281" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="576,170.65408241157564 602,183.65408241157564 576,196.65408241157564 550,183.65408241157564" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="576" y="152.65408241157564" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">jmvtc-bill</text>
-    <text x="576" y="164.65408241157564" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">1.4M</text>
+    <polygon points="550,184.6170729025477 576,197.6170729025477 576,275 550,262" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="576,197.6170729025477 602,184.6170729025477 602,262 576,275" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="576,171.6170729025477 602,184.6170729025477 576,197.6170729025477 550,184.6170729025477" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="576" y="153.6170729025477" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">jmvtc-bill</text>
+    <text x="576" y="165.6170729025477" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">1.4M</text>
   </g>
   <g class="tower" style="animation-delay: -1.75s;">
-    <polygon points="658,252.0 684,265.0 684,289 658,276" fill="#c88109" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="684,265.0 710,252.0 710,276 684,289" fill="#895806" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="684,239.0 710,252.0 684,265.0 658,252.0" fill="#ffba0c" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="684" y="221.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">30d-java</text>
-    <text x="684" y="233.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#ffba0c">26K</text>
+    <polygon points="658,246.0 684,259.0 684,283 658,270" fill="#c88109" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="684,259.0 710,246.0 710,270 684,283" fill="#895806" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="684,233.0 710,246.0 684,259.0 658,246.0" fill="#ffba0c" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="684" y="215.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">30d-java</text>
+    <text x="684" y="227.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#ffba0c">26K</text>
   </g>
   <g class="tower" style="animation-delay: -2.1s;">
-    <polygon points="766,176.2771614221731 792,189.2771614221731 792,281 766,268" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="792,189.2771614221731 818,176.2771614221731 818,268 792,281" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="792,163.2771614221731 818,176.2771614221731 792,189.2771614221731 766,176.2771614221731" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="792" y="145.2771614221731" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">kuber-vault</text>
-    <text x="792" y="157.2771614221731" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">2.3M</text>
+    <polygon points="766,178.09133510423004 792,191.09133510423004 792,275 766,262" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="792,191.09133510423004 818,178.09133510423004 818,262 792,275" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="792,165.09133510423004 818,178.09133510423004 792,191.09133510423004 766,178.09133510423004" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="792" y="147.09133510423004" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">kuber-vault</text>
+    <text x="792" y="159.09133510423004" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">2.3M</text>
   </g>
   <g class="tower" style="animation-delay: -2.45s;">
-    <polygon points="154,310.7330233733036 180,323.7330233733036 180,415 154,402" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="180,323.7330233733036 206,310.7330233733036 206,402 180,415" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="180,297.7330233733036 206,310.7330233733036 180,323.7330233733036 154,310.7330233733036" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="180" y="279.7330233733036" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">kuber-main</text>
-    <text x="180" y="291.7330233733036" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">2.2M</text>
+    <polygon points="154,324.4945975994609 180,337.4945975994609 180,421 154,408" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="180,337.4945975994609 206,324.4945975994609 206,408 180,421" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="180,311.4945975994609 206,324.4945975994609 180,337.4945975994609 154,324.4945975994609" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="180" y="293.4945975994609" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">kuber-main</text>
+    <text x="180" y="305.4945975994609" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">2.2M</text>
   </g>
   <g class="tower" style="animation-delay: -2.8s;">
-    <polygon points="262,348.86403768302307 288,361.86403768302307 288,423 262,410" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="288,361.86403768302307 314,348.86403768302307 314,410 288,423" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="288,335.86403768302307 314,348.86403768302307 288,361.86403768302307 262,348.86403768302307" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="288" y="317.86403768302307" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">musicck</text>
-    <text x="288" y="329.86403768302307" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">303K</text>
+    <polygon points="262,359.14895641190503 288,372.14895641190503 288,429 262,416" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="288,372.14895641190503 314,359.14895641190503 314,416 288,429" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="288,346.14895641190503 314,359.14895641190503 288,372.14895641190503 262,359.14895641190503" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="288" y="328.14895641190503" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">musicck</text>
+    <text x="288" y="340.14895641190503" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">303K</text>
   </g>
   <g class="tower" style="animation-delay: -3.15s;">
-    <polygon points="370,341.68445554510384 396,354.68445554510384 396,415 370,402" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="396,354.68445554510384 422,341.68445554510384 422,402 396,415" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="396,328.68445554510384 422,341.68445554510384 396,354.68445554510384 370,341.68445554510384" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="396" y="310.68445554510384" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">elex-admin</text>
-    <text x="396" y="322.68445554510384" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">287K</text>
+    <polygon points="370,351.874710674515 396,364.874710674515 396,421 370,408" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="396,364.874710674515 422,351.874710674515 422,408 396,421" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="396,338.874710674515 422,351.874710674515 396,364.874710674515 370,351.874710674515" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="396" y="320.874710674515" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">elex-admin</text>
+    <text x="396" y="332.874710674515" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">287K</text>
   </g>
   <g class="tower" style="animation-delay: -3.5s;">
-    <polygon points="478,282.0 504,295.0 504,423 478,410" fill="#1badc3" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="504,295.0 530,282.0 530,410 504,423" fill="#137685" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="504,269.0 530,282.0 504,295.0 478,282.0" fill="#28f8ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="504" y="251.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">Echo</text>
-    <text x="504" y="263.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#28f8ff">25.2M</text>
+    <polygon points="478,300.0 504,313.0 504,429 478,416" fill="#1badc3" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="504,313.0 530,300.0 530,416 504,429" fill="#137685" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="504,287.0 530,300.0 504,313.0 478,300.0" fill="#28f8ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="504" y="269.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">Echo</text>
+    <text x="504" y="281.0" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#28f8ff">25.2M</text>
   </g>
   <g class="tower" style="animation-delay: -3.85s;">
-    <polygon points="586,322.9744115857838 612,335.9744115857838 612,415 586,402" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="612,335.9744115857838 638,322.9744115857838 638,402 612,415" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="612,309.9744115857838 638,322.9744115857838 612,335.9744115857838 586,322.9744115857838" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="612" y="291.9744115857838" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">musicckk</text>
-    <text x="612" y="303.9744115857838" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">989K</text>
+    <polygon points="586,335.32351794127027 612,348.32351794127027 612,421 586,408" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="612,348.32351794127027 638,335.32351794127027 638,408 612,421" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="612,322.32351794127027 638,335.32351794127027 612,348.32351794127027 586,335.32351794127027" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="612" y="304.32351794127027" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">musicckk</text>
+    <text x="612" y="316.32351794127027" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">989K</text>
   </g>
   <g class="tower" style="animation-delay: -4.2s;">
-    <polygon points="694,342.7156645041124 720,355.7156645041124 720,423 694,410" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="720,355.7156645041124 746,342.7156645041124 746,410 720,423" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="720,329.7156645041124 746,342.7156645041124 720,355.7156645041124 694,342.7156645041124" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="720" y="311.7156645041124" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">tricard</text>
-    <text x="720" y="323.7156645041124" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">455K</text>
+    <polygon points="694,353.71001090748405 720,366.71001090748405 720,429 694,416" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="720,366.71001090748405 746,353.71001090748405 746,416 720,429" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="720,340.71001090748405 746,353.71001090748405 720,366.71001090748405 694,353.71001090748405" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="720" y="322.71001090748405" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">tricard</text>
+    <text x="720" y="334.71001090748405" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">455K</text>
   </g>
   <g class="tower" style="animation-delay: -4.55s;">
-    <polygon points="802,322.09813115612735 828,335.09813115612735 828,415 802,402" fill="#0d9769" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="828,335.09813115612735 854,322.09813115612735 854,402 828,415" fill="#086748" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="828,309.09813115612735 854,322.09813115612735 828,335.09813115612735 802,322.09813115612735" fill="#12da98" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="828" y="291.09813115612735" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">everything-ai</text>
-    <text x="828" y="303.09813115612735" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#12da98">1.0M</text>
+    <polygon points="802,334.5483467919588 828,347.5483467919588 828,421 802,408" fill="#0d9769" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="828,347.5483467919588 854,334.5483467919588 854,408 828,421" fill="#086748" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="828,321.5483467919588 854,334.5483467919588 828,347.5483467919588 802,334.5483467919588" fill="#12da98" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="828" y="303.5483467919588" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">everything-ai</text>
+    <text x="828" y="315.5483467919588" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#12da98">1.0M</text>
   </g>
 
   <!-- Footer Legend -->
   <line x1="36" y1="440" x2="1004" y2="440" stroke="#1E293B" stroke-width="1"/>
   <rect x="36" y="454" width="10" height="10" rx="2" fill="#3B82F6"/><text x="52" y="463" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#94A3B8">TypeScript</text><rect x="152" y="454" width="10" height="10" rx="2" fill="#22D3EE"/><text x="168" y="463" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#94A3B8">Python</text><rect x="268" y="454" width="10" height="10" rx="2" fill="#10B981"/><text x="284" y="463" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#94A3B8">Shell</text><rect x="384" y="454" width="10" height="10" rx="2" fill="#F59E0B"/><text x="400" y="463" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#94A3B8">Java</text>
-  <text x="1004" y="463" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">Live 365-day contrib skyline activates via profile-3d.yml Action</text>
+  <text x="1004" y="463" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#64748B">Live 365-day contrib skyline &amp; snake rendered below</text>
 </svg>
