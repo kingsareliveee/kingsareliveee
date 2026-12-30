@@ -113,18 +113,18 @@
     <text x="612" y="316.32351794127027" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">989K</text>
   </g>
   <g class="tower" style="animation-delay: -4.2s;">
-    <polygon points="694,352.42161133602394 720,365.42161133602394 720,429 694,416" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="720,365.42161133602394 746,352.42161133602394 746,416 720,429" fill="#214889" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="720,339.42161133602394 746,352.42161133602394 720,365.42161133602394 694,352.42161133602394" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="720" y="321.42161133602394" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">tricard</text>
-    <text x="720" y="333.42161133602394" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">501K</text>
+    <polygon points="694,342.5483467919588 720,355.5483467919588 720,429 694,416" fill="#0d9769" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="720,355.5483467919588 746,342.5483467919588 746,416 720,429" fill="#086748" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="720,329.5483467919588 746,342.5483467919588 720,355.5483467919588 694,342.5483467919588" fill="#12da98" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="720" y="311.5483467919588" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">everything-ai</text>
+    <text x="720" y="323.5483467919588" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#12da98">1.0M</text>
   </g>
   <g class="tower" style="animation-delay: -4.55s;">
-    <polygon points="802,334.5483467919588 828,347.5483467919588 828,421 802,408" fill="#0d9769" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="828,347.5483467919588 854,334.5483467919588 854,408 828,421" fill="#086748" stroke="#0d1117" stroke-width="1"/>
-    <polygon points="828,321.5483467919588 854,334.5483467919588 828,347.5483467919588 802,334.5483467919588" fill="#12da98" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
-    <text x="828" y="303.5483467919588" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">everything-ai</text>
-    <text x="828" y="315.5483467919588" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#12da98">1.0M</text>
+    <polygon points="802,344.15721906788076 828,357.15721906788076 828,421 802,408" fill="#306ac9" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="828,357.15721906788076 854,344.15721906788076 854,408 828,421" fill="#214889" stroke="#0d1117" stroke-width="1"/>
+    <polygon points="828,331.15721906788076 854,344.15721906788076 828,357.15721906788076 802,344.15721906788076" fill="#4599ff" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="828" y="313.15721906788076" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">tricard</text>
+    <text x="828" y="325.15721906788076" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" fill="#4599ff">511K</text>
   </g>
 
   <!-- Footer Legend -->
